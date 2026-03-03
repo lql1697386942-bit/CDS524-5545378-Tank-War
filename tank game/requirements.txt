@@ -1,0 +1,15 @@
+# CDS524 强化学习课程作业 - 坦克大战 DQN 依赖
+# Python 3.8+
+
+# 游戏与渲染
+pygame>=2.1.0
+
+# 强化学习
+torch>=1.9.0
+numpy>=1.20.0
+
+# 可视化（训练曲线）
+matplotlib>=3.4.0
+
+# Colab 虚拟显示（可选，仅 Colab 需要）
+pyvirtualdisplay>=2.0
